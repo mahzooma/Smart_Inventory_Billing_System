@@ -1,0 +1,17 @@
+product_id,name,price,stock,minimum_stock
+101,Sunflower Oil (1 L),145.0,25,10
+102,Coconut Oil (1 L),210.0,18,8
+103,Matta Rice (5 kg),350.0,30,10
+104,Basmati Rice (1 kg),120.0,20,8
+105,Wheat Flour (1 kg),55.0,25,10
+106,Sugar (1 kg),48.0,40,15
+107,Tea Powder (500 g),180.0,12,5
+108,Coffee Powder (250 g),140.0,15,6
+109,Milk Powder (500 g),260.0,10,5
+110,Toor Dal (1 kg),160.0,20,8
+111,Green Gram (1 kg),130.0,18,7
+112,Salt (1 kg),25.0,57,12
+113,Bathing Soap,40.0,30,10
+114,Washing Powder (1 kg),110.0,8,10
+115,Dishwash Liquid (500 ml),95.0,14,6
+116,Turmeric Powder 250 g,12.0,10,10

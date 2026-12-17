@@ -1,0 +1,4 @@
+bill_id,product_id,name,price,quantity,subtotal
+1,112,Salt (1 kg),25.0,1,25.0
+2,102,Coconut Oil (1 L),210.0,2,420.0
+3,102,Coconut Oil (1 L),210.0,2,420.0
