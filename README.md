@@ -28,7 +28,7 @@ This project was independently developed as a personal learning project to pract
 ## Project Structure
 
 - `smart_inventory.py` – Main application source code
-- `smart_inventory_cleaned.ipynb` – Jupyter Notebook
+- `smart_inventory.ipynb` – Jupyter Notebook
 - `products.csv` – Product details and stock information
 - `bills.csv` – Customer billing records
 - `bill_items.csv` – Individual items included in each bill
